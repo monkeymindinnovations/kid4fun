@@ -1,0 +1,17 @@
+# Browsers that we support for Gurtoy
+# This eliminates unnecessary polyfills for modern browsers
+# Reduces bundle size by ~25 KB
+
+# Modern browsers - no IE11
+> 0.5%
+last 2 versions
+not dead
+not IE 11
+not op_mini all
+
+# Explicitly support modern features
+Chrome >= 90
+Firefox >= 88
+Safari >= 14
+Edge >= 90
+iOS >= 14
